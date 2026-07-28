@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>Starry NowPlaying</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 星空背景 -->
+  <canvas id="starfield"></canvas>
+
+  <!-- 播放資訊面板：cover / video / lyrics 依優先順序切換顯示 -->
+  <div id="mediaPanel" class="hidden">
+
+    <div id="visualStage">
+      <img id="coverArt" alt="cover" draggable="false">
+      <div id="lyricsView"><div id="lyricsText">—</div></div>
+      <div id="videoView"></div>
+    </div>
+
+    <div id="trackInfo">
+      <div id="trackTitle">—</div>
+      <div id="trackArtist">—</div>
+    </div>
+
+    <div id="controlBar">
+      <button id="btnPrev"  class="ctrl-btn" title="上一首">⏮</button>
+      <button id="btnPlay"  class="ctrl-btn" title="播放/暫停">⏸</button>
+      <button id="btnNext"  class="ctrl-btn" title="下一首">⏭</button>
+      <button id="btnSkipAd" class="ctrl-btn ctrl-btn--warn" title="跳過廣告（部分平台可能無效）">AD ⏭</button>
+    </div>
+
+    <div id="bridgeHint" class="hidden">
+      未連接控制橋接服務，播放控制按鈕暫時無法生效。
+    </div>
+  </div>
+
+  <!-- 除錯用：顯示 Lively 實際傳入的媒體資料（config.js 設 debug:true 才會出現） -->
+  <pre id="debugOverlay"></pre>
+
+  <script src="config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

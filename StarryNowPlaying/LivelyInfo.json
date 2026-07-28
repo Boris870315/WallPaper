@@ -1,0 +1,16 @@
+{
+  "AppVersion": "2.0.9.36",
+  "Title": "Starry NowPlaying",
+  "Type": "web",
+  "IsAbsolutePath": false,
+  "FileName": "index.html",
+  "Preview": "",
+  "Thumbnail": "",
+  "Desc": "星空主題動態桌布：即時顯示系統目前播放的音樂/影片資訊（曲名、演出者、封面），並提供播放控制列。沒有影片縮圖時顯示歌詞，沒有歌詞時顯示預設圖片，什麼都沒有時只留下星空。",
+  "Author": "You",
+  "License": "",
+  "Contact": "",
+  "Arguments": "--system-nowplaying --pause-event true",
+  "ItemId": "",
+  "AppMalware": false
+}

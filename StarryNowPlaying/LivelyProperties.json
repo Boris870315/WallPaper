@@ -1,0 +1,55 @@
+{
+  "starDensity": {
+    "text": "星星密度",
+    "type": "slider",
+    "min": 40,
+    "max": 1200,
+    "tick": 1160,
+    "value": 960
+  },
+  "shootingStars": {
+    "text": "啟用流星",
+    "type": "checkbox",
+    "value": true
+  },
+  "accentColor": {
+    "text": "主題色",
+    "type": "color",
+    "value": "#8ab4ff"
+  },
+  "showLyrics": {
+    "text": "無影片畫面時顯示歌詞",
+    "type": "checkbox",
+    "value": true
+  },
+  "panelOpacity": {
+    "text": "資訊面板不透明度",
+    "type": "slider",
+    "min": 20,
+    "max": 100,
+    "tick": 100,
+    "value": 78
+  },
+  "bridgePort": {
+    "text": "控制橋接埠 (Media Bridge Port)",
+    "type": "textbox",
+    "value": "5678"
+  },
+  "youtubeApiKey": {
+    "text": "YouTube API 金鑰（偵測到影片時嵌入播放器；留空則只顯示縮圖）",
+    "type": "textbox",
+    "value": ""
+  },
+  "videoMuted": {
+    "text": "桌布內的影片靜音（避免與原本聲音重疊）",
+    "type": "checkbox",
+    "value": true
+  },
+  "defaultCover": {
+    "type": "folderDropdown",
+    "value": "default_cover.svg",
+    "text": "預設封面圖（沒有任何播放資訊時使用）",
+    "filter": "*.jpg|*.png|*.svg",
+    "folder": "images"
+  }
+}
